@@ -8,7 +8,7 @@ This is an **internal preparation checklist**. Remove or revise internal-only no
 - [x] APK byte size verified: `64,777,970`
 - [x] APK SHA-256 verified: `B3C750691544D36ED914F5A72D2BBBA21F368CAB00F11563DB68BC6E2E90BD50`
 - [x] Read-only static inspection performed
-- [ ] Compare embedded signing certificate fingerprint against the **previously approved** signing certificate record
+- [x] Compared B0006 and B0007 with Android SDK 36.0.0 apksigner; both verify and share signing certificate SHA-256 `AB690C4B3116E4D56E7EAADB819C449C34C4FE7E4A79E9DD553F29093AD3E4F3`
 - [ ] Record owner acceptance of residual embedded build-path metadata
 
 ## GitHub
