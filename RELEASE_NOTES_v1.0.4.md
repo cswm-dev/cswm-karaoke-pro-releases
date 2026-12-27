@@ -7,7 +7,7 @@
 - Package: `com.comesingwithme.karaoke`
 - Version: `1.0.4` (version code `7`)
 - Candidate: `B0007 / RC05`
-- APK asset: `CSWM_Karaoke_PRO_v1.0.4_B0007_RC05.apk`
+- APK asset: `CSWM-Karaoke-PRO-v1.0.4.apk`
 - Size: `64,777,970 bytes`
 - SHA-256: `B3C750691544D36ED914F5A72D2BBBA21F368CAB00F11563DB68BC6E2E90BD50`
 
@@ -30,3 +30,7 @@ See [INSTALLATION.md](INSTALLATION.md).
 ## Scope
 
 This release does **not** include the deferred Auto Sync V2 adaptive quota optimization. The existing synchronization workflow is being retained.
+
+## Internal artifact traceability
+
+The original approved build artifact is `CSWM_Karaoke_PRO_v1.0.4_B0007_RC05.apk`. The public asset name `CSWM-Karaoke-PRO-v1.0.4.apk` is a filename-only change; the APK bytes, package, version code, and signature must remain unchanged.
