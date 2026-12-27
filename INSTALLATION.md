@@ -6,7 +6,7 @@
 
 1. Open the official repository: https://github.com/cswm-dev/cswm-karaoke-pro-releases
 2. Open **Releases** and select the approved version `v1.0.4` when available.
-3. Download the APK asset named `CSWM_Karaoke_PRO_v1.0.4_B0007_RC05.apk`.
+3. Download the APK asset named `CSWM-Karaoke-PRO-v1.0.4.apk`.
 4. Check the SHA-256 digest against [SHA256SUMS.txt](SHA256SUMS.txt). Do not install a file with a different digest.
 
 ## Install
@@ -27,7 +27,7 @@ The package ID is `com.comesingwithme.karaoke`. Android normally requires the sa
 Run in the directory containing the downloaded APK:
 
 ```powershell
-(Get-FileHash .\CSWM_Karaoke_PRO_v1.0.4_B0007_RC05.apk -Algorithm SHA256).Hash
+(Get-FileHash .\CSWM-Karaoke-PRO-v1.0.4.apk -Algorithm SHA256).Hash
 ```
 
 Expected digest:
