@@ -4,7 +4,7 @@ This is an **internal preparation checklist**. Remove or revise internal-only no
 
 ## Artifact
 
-- [x] Approved APK filename and version identified: `CSWM_Karaoke_PRO_v1.0.4_B0007_RC05.apk`
+- [x] Approved APK filename and version identified: `CSWM-Karaoke-PRO-v1.0.4.apk`
 - [x] APK byte size verified: `64,777,970`
 - [x] APK SHA-256 verified: `B3C750691544D36ED914F5A72D2BBBA21F368CAB00F11563DB68BC6E2E90BD50`
 - [x] Read-only static inspection performed
@@ -35,3 +35,5 @@ This is an **internal preparation checklist**. Remove or revise internal-only no
 - Do not rebuild or re-sign B0007 without a separate change-control decision.
 - Do not modify production Firebase, Auto Sync, or song catalog as part of release documentation.
 - Do not mark the release complete until the public asset is accessible and its checksum matches.
+
+- [ ] Confirm renamed public asset `CSWM-Karaoke-PRO-v1.0.4.apk` still has the approved SHA-256 before publishing.
