@@ -14,7 +14,7 @@ Official Android APK releases for **CSWM Karaoke PRO**.
 | Version code | `7` |
 | Internal build | `B0007` |
 | Release candidate | `RC05` |
-| APK filename | `CSWM_Karaoke_PRO_v1.0.4_B0007_RC05.apk` |
+| APK filename | `CSWM-Karaoke-PRO-v1.0.4.apk` |
 | APK size | `64,777,970 bytes` |
 
 The APK has **not** been uploaded to this repository. Once approved and published, obtain it from the GitHub **Releases** page, not from source-code archives.
