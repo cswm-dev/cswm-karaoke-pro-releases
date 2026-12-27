@@ -1,41 +1,49 @@
-# CSWM Karaoke PRO
+# 🎤 CSWM Karaoke PRO
 
-Official Android APK releases for **CSWM Karaoke PRO**.
+**CSWM Karaoke PRO** is an Android karaoke companion for browsing, searching, and playing available karaoke songs.
 
-> **Release preparation in progress.** This repository is currently private. No public APK download has been published yet.
+## Download
 
-## Android release candidate
+**Latest version: v1.0.4 (B0007 / RC05)**
 
-| Field | Value |
+- **[Download CSWM Karaoke PRO v1.0.4](https://github.com/cswm-dev/cswm-karaoke-pro-releases/releases/tag/v1.0.4)**
+- [Direct APK download](https://github.com/cswm-dev/cswm-karaoke-pro-releases/releases/download/v1.0.4/CSWM-Karaoke-PRO-v1.0.4.apk)
+- [All releases](https://github.com/cswm-dev/cswm-karaoke-pro-releases/releases/latest)
+
+Download the APK under **Assets** on the release page. The GitHub **Code → Download ZIP** option is not the Android installer.
+
+## Features
+
+- Browse available karaoke songs by category.
+- Search by song title or song number.
+- Access available karaoke versions with and without melody.
+- Mobile-friendly Android interface and a maintained song catalog.
+
+Available content and features may vary with the catalog and connectivity.
+
+## Release details
+
+| Item | Value |
 | --- | --- |
 | App | CSWM Karaoke PRO |
-| Android package | `com.comesingwithme.karaoke` |
 | Version | `1.0.4` |
-| Version code | `7` |
-| Internal build | `B0007` |
-| Release candidate | `RC05` |
-| APK filename | `CSWM-Karaoke-PRO-v1.0.4.apk` |
-| APK size | `64,777,970 bytes` |
+| Android version code | `7` |
+| Internal build | `B0007 / RC05` |
+| Android package | `com.comesingwithme.karaoke` |
+| Minimum Android | Android 7.0 (API 24) |
+| APK | `CSWM-Karaoke-PRO-v1.0.4.apk` |
+| APK size | 64,777,970 bytes |
 
-The APK has **not** been uploaded to this repository. Once approved and published, obtain it from the GitHub **Releases** page, not from source-code archives.
+## Installation and verification
 
-## Install
+Follow the [Android installation guide](INSTALLATION.md). Check the downloaded file against [SHA256SUMS.txt](SHA256SUMS.txt) before installing.
 
-Read [INSTALLATION.md](INSTALLATION.md) before installing. Download APKs only from the official release page after it becomes available.
+## Release notes
 
-## Verify the download
+See [v1.0.4 release notes](https://github.com/cswm-dev/cswm-karaoke-pro-releases/releases/tag/v1.0.4).
 
-See [SHA256SUMS.txt](SHA256SUMS.txt) for the expected SHA-256 checksum. Compare it against the downloaded APK before installation.
+## Support and safety
 
-## Release information
+If GitHub Issues are available, you can report reproducible app problems there. Include your Android version and the steps to reproduce, but **never** share passwords, private personal information, or credentials.
 
-- [Release notes](RELEASE_NOTES_v1.0.4.md)
-- [Installation and verification guide](INSTALLATION.md)
-
-## Safety and privacy
-
-This repository is for **release artifacts and public-facing documentation only**. Do not commit private source code, service-account files, signing keys, Firebase credentials, internal recovery files, or other secrets.
-
-## Support
-
-For bug reports, use the repository Issues page once it is enabled and publicly available. Do not include passwords, personal information, or sensitive account details in reports.
+This repository distributes Android release files and public documentation. It does not contain the application's private development source or credentials.
