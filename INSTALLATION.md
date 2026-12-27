@@ -1,43 +1,51 @@
-# Installing CSWM Karaoke PRO on Android
+# Install CSWM Karaoke PRO on Android
 
-**Status:** The official APK is not public yet. Follow these steps only after the approved GitHub Release has been published.
+This guide covers the official **v1.0.4** Android APK release.
 
-## Before you install
+## 1. Download the APK
 
-1. Open the official repository: https://github.com/cswm-dev/cswm-karaoke-pro-releases
-2. Open **Releases** and select the approved version `v1.0.4` when available.
-3. Download the APK asset named `CSWM-Karaoke-PRO-v1.0.4.apk`.
-4. Check the SHA-256 digest against [SHA256SUMS.txt](SHA256SUMS.txt). Do not install a file with a different digest.
+1. Open the [official v1.0.4 release page](https://github.com/cswm-dev/cswm-karaoke-pro-releases/releases/tag/v1.0.4).
+2. Expand **Assets** if needed.
+3. Tap **`CSWM-Karaoke-PRO-v1.0.4.apk`** to download.
+4. Wait for the download to finish.
 
-## Install
+**Do not select GitHub's Code → Download ZIP**; that archive is not the app installer.
 
-1. On your Android phone, open the downloaded APK.
-2. If Android requests permission to install from that source, review the prompt and allow it only for the source you trust.
-3. Complete the Android installer prompts.
-4. Open CSWM Karaoke PRO and confirm it launches and loads its song catalog.
+## 2. Install on Android
 
-**Android requirement:** The APK declares minimum Android SDK 24 (Android 7.0). Device compatibility and behavior may vary.
+1. Open the downloaded APK from your browser's downloads or your phone's Files app.
+2. Review any Android security prompt. If prompted to allow installation from that source, enable it only if you trust the source and intend to install this APK.
+3. Tap **Install** and wait for completion.
+4. Open **CSWM Karaoke PRO** and check that the song catalog loads.
 
-## Existing installation
+**Minimum Android version:** Android 7.0 (API 24). Installation and playback may vary by device and connectivity.
 
-The package ID is `com.comesingwithme.karaoke`. Android normally requires the same signing identity for an in-place upgrade. **Do not uninstall an existing installation merely to bypass a signature mismatch**; doing so can remove locally stored app data. Report a signature mismatch before proceeding.
+## Updating an existing installation
 
-## Verify on Windows (PowerShell)
+For an in-place update, Android requires a compatible package name and signing identity, plus a higher version code than the currently installed version. This release uses package `com.comesingwithme.karaoke` and version code `7`.
 
-Run in the directory containing the downloaded APK:
+If Android reports a signature conflict or refuses the update, **do not immediately uninstall the existing app**. Uninstalling may delete local app data. Check the installed app version and contact support.
 
-```powershell
-(Get-FileHash .\CSWM-Karaoke-PRO-v1.0.4.apk -Algorithm SHA256).Hash
-```
+GitHub Releases downloads do **not** automatically update installed Android apps. Check the [latest releases page](https://github.com/cswm-dev/cswm-karaoke-pro-releases/releases/latest) for future versions.
 
-Expected digest:
+## Verify the downloaded APK (optional, recommended)
+
+Expected SHA-256:
 
 ```text
 B3C750691544D36ED914F5A72D2BBBA21F368CAB00F11563DB68BC6E2E90BD50
 ```
 
-## Important
+On Windows, open PowerShell in the folder containing the downloaded APK and run:
 
-- Install only a release asset from the official repository.
-- GitHub's **Code > Download ZIP** is not the Android app.
-- Never share login credentials or private data in public issue reports.
+```powershell
+(Get-FileHash .\CSWM-Karaoke-PRO-v1.0.4.apk -Algorithm SHA256).Hash
+```
+
+The output should match the expected checksum exactly. You can also consult [SHA256SUMS.txt](SHA256SUMS.txt).
+
+## Safety
+
+- Download only from the official GitHub repository and release page.
+- Do not install an APK if its checksum differs from the published value.
+- Do not share private account information in public issue reports.
