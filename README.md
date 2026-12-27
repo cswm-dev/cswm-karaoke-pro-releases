@@ -31,7 +31,6 @@ See [SHA256SUMS.txt](SHA256SUMS.txt) for the expected SHA-256 checksum. Compare 
 
 - [Release notes](RELEASE_NOTES_v1.0.4.md)
 - [Installation and verification guide](INSTALLATION.md)
-- [Release publication checklist](RELEASE_CHECKLIST.md)
 
 ## Safety and privacy
 
